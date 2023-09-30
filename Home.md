@@ -1,13 +1,3 @@
-Welcome to the dynamic-xml-generator wiki!
-
-
-
-
-
-
-
-
-
 Welcome to Dynamic XML Generator from CSV
 
 
